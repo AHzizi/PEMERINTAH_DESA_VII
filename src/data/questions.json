@@ -1,0 +1,1212 @@
+[
+  {
+    "id": 1,
+    "question": "Para Kepala Urusan di Desa dipimpin oleh:",
+    "options": [
+      "Kepala Desa",
+      "Camat",
+      "Sekretaris Desa",
+      "Ketua BPD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Urusan di Desa merupakan bagian dari Perangkat Desa yang dipimpin oleh Sekretaris Desa untuk melaksanakan tugas-tugas teknis administrasi."
+  },
+  {
+    "id": 2,
+    "question": "Para Kepala Seksi merupakan unsur pembantu dan pelaksana tugas operasional:",
+    "options": [
+      "Sekretaris Desa",
+      "Camat",
+      "Kepala Desa",
+      "Ketua BPD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Seksi adalah unsur pelaksana teknis yang merupakan pembantu Kepala Desa dalam melaksanakan tugas operasional pemerintahan desa."
+  },
+  {
+    "id": 3,
+    "question": "Tingkat perkembangan Desa:",
+    "options": [
+      "Swakelola, Swadaya, Swaraya",
+      "Swarasa, Swawarna, Swawawasan",
+      "Swasembada, Swakarya, Swadaya",
+      "Swasembada, Swakelola, Swadaya"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tingkat perkembangan Desa yang umum dikenal berdasarkan klasifikasi adalah Desa Swadaya (tertinggal), Desa Swakarya (berkembang), dan Desa Swasembada (maju)."
+  },
+  {
+    "id": 4,
+    "question": "Penyelenggaran urusan pemerintah dan kepentingan masyarakat setempat dalam sistem pemerintahan NKRI disebut...",
+    "options": [
+      "Desa",
+      "Pemerintah desa",
+      "Pemerintahan desa",
+      "Kepala desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pemerintahan Desa adalah penyelenggaraan urusan pemerintahan dan kepentingan masyarakat setempat dalam sistem pemerintahan Negara Kesatuan Republik Indonesia (UU No. 6 Tahun 2014 tentang Desa)."
+  },
+  {
+    "id": 5,
+    "question": "Unsur pembantu Kepala Desa sebagai pelaksana tugas operasional adalah...",
+    "options": [
+      "Pelaksana teknis",
+      "Sekretaris desa",
+      "Kepala urusan",
+      "Kepala seksi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kepala Seksi (Kasi) adalah unsur pelaksana teknis yang merupakan pembantu Kepala Desa sebagai pelaksana tugas operasional (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 6,
+    "question": "Di bawah ini yang bukan fungsi dari sekretaris desa adalah...",
+    "options": [
+      "Melaksanakan urusan ketatausahaan seperti administrasi, arsip, surat menyurat",
+      "Melaksanakan urusan perencanaan seperti menyusun rencana anggaran dan pendapatan belanja desa",
+      "Melaksanakan urusan umum seperti penataan administrasi sarana dan prasarana kantor, inventaris, dan pelayanan umum",
+      "Melaksanakan penyuluhan dan motivasi terhadap pelaksanaan hak dan kewajiban masyarakat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Melaksanakan penyuluhan dan motivasi terhadap pelaksanaan hak dan kewajiban masyarakat adalah tugas dari Kepala Seksi Pelayanan, bukan Sekretaris Desa (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 7,
+    "question": "Melaksanakan manajemen tata praja pemerintahan, menyusun rancangan regulasi desa, pembinaan masalah pertanahan, pembinaan ketentraman dan ketertiban, perlindungan masyarakat dan kependudukan adalah tugas dan fungsi dari...",
+    "options": [
+      "Kepala seksi pelayanan",
+      "Sekretaris desa",
+      "Kepala seksi kesejahteraan",
+      "Kepala seksi pemerintahan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tugas tersebut adalah tugas dan fungsi dari Kepala Seksi Pemerintahan (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 8,
+    "question": "Rencana pembangunan jangka menengah desa RPJM DES adalah rencana kegiatan pembangunan desa untuk jangka waktu...",
+    "options": [
+      "3 tahun",
+      "4 tahun",
+      "6 tahun",
+      "7 tahun"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RPJM Desa adalah rencana kegiatan pembangunan Desa untuk jangka waktu 6 (enam) tahun (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 9,
+    "question": "Dana desa adalah dana yang bersumber dari...",
+    "options": [
+      "Anggaran kecamatan",
+      "Anggaran kabupaten",
+      "Anggaran provinsi",
+      "Anggaran dan Pendapatan belanja negara"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Dana Desa adalah dana yang bersumber dari Anggaran Pendapatan dan Belanja Negara (APBN) yang diperuntukkan bagi Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 10,
+    "question": "Bendahara desa adalah unsur staf...",
+    "options": [
+      "Kepala seksi di desa",
+      "Kepala urusan di desa",
+      "Sekretaris desa",
+      "Kepala dusun di desa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bendahara Desa adalah salah satu jabatan dalam struktur Kepala Urusan (Kaur Keuangan) yang bertanggung jawab dalam urusan administrasi keuangan (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 11,
+    "question": "Keuangan desa adalah semua hak dan kewajiban desa yang dapat dinilai dengan...",
+    "options": [
+      "Kerja perangkat desa menarik pajak",
+      "Penerimaan dari pajak bumi dan bangunan",
+      "Uang dan barang yang berhubungan dengan pelaksana hak dan kewajiban desa",
+      "Pajak dari setiap warga desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Keuangan Desa adalah semua hak dan kewajiban Desa yang dapat dinilai dengan uang serta segala sesuatu berupa uang dan barang yang berhubungan dengan pelaksanaan hak dan kewajiban Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 12,
+    "question": "Sekretaris desa dalam urusan keuangan di desa mempunyai tugas...",
+    "options": [
+      "Penyeleksian",
+      "Pengawasan",
+      "Pembelanjaan",
+      "Koordinator"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sekretaris Desa bertindak sebagai Koordinator Pelaksana Teknis Pengelolaan Keuangan Desa (PTPKD) di bawah Kepala Desa sebagai Pemegang Kekuasaan Pengelolaan Keuangan Desa (PPKD) (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 13,
+    "question": "Pembentukan daerah-daerah kabupaten dalam lingkungan provinsi Jawa Tengah diatur dalam...",
+    "options": [
+      "UU No. 10 Tahun 2004",
+      "UU No. 32 Tahun 2004",
+      "UU No. 13 Tahun 1950",
+      "UU No. 8 Tahun 1954"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pembentukan daerah-daerah kabupaten dalam lingkungan Provinsi Jawa Tengah diatur dalam Undang-Undang Nomor 13 Tahun 1950."
+  },
+  {
+    "id": 14,
+    "question": "Pembentukan panitia Kepala Desa ditetapkan dengan...",
+    "options": [
+      "Keputusan Kepala Desa",
+      "Peraturan Desa",
+      "Peraturan Bupati",
+      "BPD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Panitia Pemilihan Kepala Desa ditetapkan dengan Keputusan Bupati/Wali Kota (Peraturan Bupati/Wali Kota) (Permendagri No. 112 Tahun 2014)."
+  },
+  {
+    "id": 15,
+    "question": "Barang milik desa yang berasal dari kekayaan asli desa dibeli atau diperoleh atas beban APB Desa atau perolehan hak lainnya yang sah adalah...",
+    "options": [
+      "Aset desa",
+      "Dana desa",
+      "Kekayaan desa",
+      "Harta desa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Deskripsi tersebut merupakan definisi dari Aset Desa (Permendagri No. 1 Tahun 2016 tentang Pengelolaan Aset Desa)."
+  },
+  {
+    "id": 16,
+    "question": "Dana perimbangan yang diterima kabupaten/kota dalam anggaran pendapatan dan belanja daerah kabupaten/kota setelah dikurangi Dana Alokasi Khusus disebut....",
+    "options": [
+      "Aset desa",
+      "Alokasi Dana Desa",
+      "Dana desa",
+      "APB Desa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Alokasi Dana Desa (ADD) adalah dana perimbangan yang diterima kabupaten/kota dalam APBD kabupaten/kota setelah dikurangi Dana Alokasi Khusus (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 17,
+    "question": "Peraturan tentang Desa yang mengatur tentang Desa atau Desa adat saat ini adalah…….",
+    "options": [
+      "Undang-Undang Nomor 32 Tahun 2004",
+      "Undang-Undang Nomor 23 Tahun 2014",
+      "Undang-Undang Nomor 6 Tahun 2014",
+      "Peraturan Pemerintah Nomor 72 Tahun 2007"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Undang-Undang yang mengatur tentang Desa atau Desa Adat saat ini adalah Undang-Undang Nomor 6 Tahun 2014."
+  },
+  {
+    "id": 18,
+    "question": "ADD (Alokasi Dana Desa) paling sedikit diterima oleh desa sebesar....% dari dana perimbangan yang diterima kabupaten/kota dalam anggaran pendapatan dan belanja daerah kabupaten/kota setelah dikurangi Dana Alokasi Khusus.",
+    "options": [
+      "30%",
+      "25%",
+      "20%",
+      "10%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ADD paling sedikit 10% dari Dana Perimbangan yang diterima kabupaten/kota dalam APBD kabupaten/kota setelah dikurangi Dana Alokasi Khusus (UU No. 6 Tahun 2014 Pasal 72 ayat 4)."
+  },
+  {
+    "id": 19,
+    "question": "Dalam pelaksanaan tugasnya, Kepala Desa dibantu oleh:",
+    "options": [
+      "Para Kepala Dusun",
+      "Sekertaris Desa",
+      "Perangkat Desa",
+      "BPD dan Perangkat Desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Desa dalam melaksanakan tugas dibantu oleh Perangkat Desa (UU No. 6 Tahun 2014 Pasal 24)."
+  },
+  {
+    "id": 20,
+    "question": "Seluruh pendapatan desa diterima dan disetorkan melalui desa dan penggunaanya ditetapkan dalam....",
+    "options": [
+      "Keputusan Kepala Desa",
+      "Peraturan BPD",
+      "Rembug warga",
+      "APB Desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Seluruh pendapatan Desa diterima dan disetorkan melalui rekening kas Desa dan penggunaannya ditetapkan dalam Anggaran Pendapatan dan Belanja Desa (APB Desa) (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 21,
+    "question": "Dalam melaksanakan tugasnya Kepala Desa mempunyai wewenang antara lain:",
+    "options": [
+      "Memimpin penyelengggaran pemerintahan desa dan menetapkan peraturan desa.",
+      "Mengangkat dan memberhentikan perangkat desa serta menetapkan APBDes.",
+      "Memegang kekuasaan pengelolaan keuangan dan aset desa serta membina ketentraman danketertiban masyarakat desa.",
+      "(a), (b), (c) benar."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Semua yang disebutkan dalam pilihan (a), (b), dan (c) adalah benar merupakan wewenang Kepala Desa, sesuai dengan UU No. 6 Tahun 2014 Pasal 26 ayat (2)."
+  },
+  {
+    "id": 22,
+    "question": "Berdasarkan Undang-Undang yang mengatur tentang Desa saat ini, Desa memiliki kewenangan sebagai berikut:",
+    "options": [
+      "Kewenangan berdasarkan hak asal usul dan kewenangan lokal bersakala desa",
+      "Kewenangan yang ditugaskan oleh pemerintah, pemerintah provinsi, atau pemerintah daerah kab/kota",
+      "Kewenangan lain yang ditugaskan oleh pemerintah, pemerintah provinsi, atau pemerintah daerah kab/kota sesuai dengan ketentuan peraturan perundang-undangan",
+      "(a), (b), (c) benar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kewenangan Desa meliputi semua poin (a), (b), dan (c), sebagaimana diatur dalam UU No. 6 Tahun 2014 Pasal 18."
+  },
+  {
+    "id": 23,
+    "question": "Di bawah ini yang bukan merupakan asas-asas penyelenggaraaan Pemerintah Desa adalah....",
+    "options": [
+      "Kepastian hukum, Tertib Penyelenggaraan Pemerintah, Tertib Kepentingan Umu, Kearifan Lokal",
+      "Keterbukaan,/Transparansi, Proporsionalitas, Profesionalitas, Keberagaman",
+      "Akuntabilitas, Efektivitas, Efisiensi, Partisipatif",
+      "(a), (b), (c) benar",
+      "(a), (b), (c) salah"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Asas-asas penyelenggaraan Pemerintahan Desa mencakup semua poin yang disebutkan dalam (a), (b), dan (c). Sehingga, jawaban 'D. (a), (b), (c) benar' adalah yang paling tepat, yang berarti semua yang disebutkan di atas adalah asas penyelenggaraan Pemerintah Desa (UU No. 6 Tahun 2014 Pasal 2)."
+  },
+  {
+    "id": 24,
+    "question": "Dalam menyelenggarakan pemerintah desa, Kepala Desa mempunyai tugas...",
+    "options": [
+      "Menyelenggarakan pemerintahan desa dan melaksanakan pembangunan desa",
+      "Melakukan pembinaan kemasyarakatan desa dan melakukan pembenrdayaan masyarakat desa",
+      "Jawaban pada huruf A dan huruf B salah",
+      "Jawaban pada huruf A dan huruf B benar",
+      "Mengatur administrasi keuangan desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tugas Kepala Desa adalah menyelenggarakan Pemerintahan Desa, melaksanakan Pembangunan Desa, pembinaan kemasyarakatan Desa, dan pemberdayaan masyarakat Desa. Oleh karena itu, jawaban A dan B adalah benar (UU No. 6 Tahun 2014 Pasal 26 ayat 1)."
+  },
+  {
+    "id": 25,
+    "question": "Dalam pelaksanaan tugasnya, Kepala Desa dibantu oleh...",
+    "options": [
+      "Para Kepala Dusun",
+      "Sekretaris desa",
+      "Perangkat desa",
+      "BPD dan perangkat desa",
+      "LPMD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Desa dalam melaksanakan tugas dibantu oleh Perangkat Desa (UU No. 6 Tahun 2014 Pasal 24)."
+  },
+  {
+    "id": 26,
+    "question": "Dalam melaksanakan tugas dan wewenangnya Perangkat Desa bertanggung jawab kepada:",
+    "options": [
+      "Camat",
+      "Sekretaris Desa",
+      "Kepala Desa",
+      "Jawaban (a), (b), (c) benar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Perangkat Desa bertanggung jawab kepada Kepala Desa (UU No. 6 Tahun 2014 Pasal 26)."
+  },
+  {
+    "id": 27,
+    "question": "Berikut ini adalah regulasi yang mengatur tentang Pengangkatan dan Pemberhentian Perangkat Desa...",
+    "options": [
+      "UU No. 6 Tahun 2014 dan PP No. 43 Tahun 2014",
+      "Permendagri No. 83 Tahun 2015",
+      "Permendes No. 21 Tahun 2015",
+      "Permendagri No. 113 Tahun 2014",
+      "Permendes No. 22 Tahun 2015"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Permendagri No. 83 Tahun 2015 mengatur tentang Pengangkatan dan Pemberhentian Perangkat Desa."
+  },
+  {
+    "id": 28,
+    "question": "Dalam melaksanakan tugas dan wewenangnya, Perangkat Desa bertanggungjawab kepada...",
+    "options": [
+      "Camat",
+      "Sekretaris desa",
+      "Kepala desa",
+      "Semua jawaban salah"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Perangkat Desa bertanggung jawab kepada Kepala Desa (UU No. 6 Tahun 2014 Pasal 26)."
+  },
+  {
+    "id": 29,
+    "question": "Dalam melaksanakan tugasnya, Perangkat Desa dilarang...",
+    "options": [
+      "Merugikan kepentingan umum dan membuat keputusan yang menguntungkan diri sendiri, anggota keluarga, pihak lainn dan atau golongan tertentu",
+      "Melakukan tindakan meresahkan sekelompok masyarakat desa dan menjadi pengurus partai politik",
+      "Melakukan tindakan diskriminatif terhadap warga dan atau golongan masyarakat tertentu",
+      "Semua jawaban benar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Semua poin yang disebutkan dalam (a), (b), dan (c) merupakan larangan bagi Perangkat Desa (UU No. 6 Tahun 2014 Pasal 51)."
+  },
+  {
+    "id": 30,
+    "question": "Dalam proses perencanaan dan pembangunan desa, perlu melibatkan unsur-unsur sebagai berikut...",
+    "options": [
+      "Pemerintah Desa dan BPD",
+      "Pemerintah Desa dan Lembaga Kemasyarakatan",
+      "BPD dan Lembaga Kemasyarakatan",
+      "Pemerintah Desa, BPD, dan semua pemangku kepentingan",
+      "LPMD"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Proses perencanaan pembangunan Desa melibatkan Pemerintah Desa, Badan Permusyawaratan Desa, dan unsur masyarakat, yang mencakup semua pemangku kepentingan (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 31,
+    "question": "Keuangan desa adalah semua hak dan kewajiban desa yang dapat dinilai dengan uang yang berhubungan dengan pelaksanaan hak dan kewajiban desa. Di bawah ini yang merupakan urutan yang benar dari Pengelolaan Keuangan Desa adalah...",
+    "options": [
+      "Perencanaan, Pelaksanaan, Pelaporan, Penatausahaan, Pertanggungjawaban",
+      "Perencanaan, Penatausahaan, Pelaksanaan, Pelaporan, Pertanggungjawaban",
+      "Perencanaan, Pelaksanaan, Pembukuan, Pertanggungjawaban, Pelaporan",
+      "Perencanaan, Pelaksanaan, Penatausahaan, Pelaporan, Pertanggungjawaban",
+      "Perencanaan, Pelaksanaan, Penatausahaan, Pembukuan, Pertanggungjawaban"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Urutan Pengelolaan Keuangan Desa yang benar adalah Perencanaan, Pelaksanaan, Penatausahaan, Pelaporan, dan Pertanggungjawaban (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 32,
+    "question": "Berdasarkan permendagri Nomor 113 Tahun 2014 bahwa Kepala Desa adalah pemegang kekuasaan pengelolaan keuangan desa oleh karena itu Kepala Desa dapat mengambil alih tugas dari seorang Bendahara Desa. Pernyataan tersebut menurut anda adalah...",
+    "options": [
+      "Pernyataan tersebut benar karena Kepala Desa mempunyai wewenang tersebut",
+      "Pernyataan tersebut salah karena tidak sesuai dengan ketentuan yang belaku",
+      "Kedua-duanya benar",
+      "Kedua-duanya salah",
+      "Pernyataan tersebut benar karena sesuai dengan ketentuan yang berlaku"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kepala Desa tidak dapat mengambil alih tugas Bendahara Desa. Bendahara Desa memiliki tugas spesifik: menerima, menyimpan, menyetorkan/membayar, dan menatausahakan penerimaan/pengeluaran Desa (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 33,
+    "question": "Dibawah ini merupakan unsur perangkat desa sesuai dengan Permendagri Nomor 84 Tahun 2015, kecuali...",
+    "options": [
+      "Kepala Dusun",
+      "Kepala seksi",
+      "Ketua RT.RW",
+      "Sekretaris Desa",
+      "Kepala Desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Perangkat Desa terdiri atas Sekretariat Desa (Sekdes, Kaur), Pelaksana Teknis (Kasi), dan Pelaksana Kewilayahan (Kadus). Ketua RT/RW bukan unsur Perangkat Desa (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 34,
+    "question": "Sekretaris Desa adalah Koordinator Teknis Pengelolaan Keuangan Desa. Maka Sekretaris Desa mempunyai tugas antara lain melakukan verifikasi terhadap...",
+    "options": [
+      "Membuat rancangan RAPBDes",
+      "Memverifikasi administrasi keuangan",
+      "Melakukan pengendalian terhadap pelaksanaan kegiatan",
+      "Semua jawaban benar",
+      "(a), (b), (c) salah"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sebagai Koordinator Teknis Pengelolaan Keuangan Desa (PTPKD), Sekretaris Desa memiliki tugas yang mencakup semua poin tersebut (Membuat rancangan RAPBDes, Memverifikasi administrasi keuangan, dan Melakukan pengendalian terhadap pelaksanaan kegiatan) (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 35,
+    "question": "Peraturan Desa adalah peraturan perundang-undangan yang ditetapkan oleh Kepala Desa bersama Badang Permusyawaratan Desa. Di bawah ini merupakan manfaat dari Peraturan Desa yakni, kecuali...",
+    "options": [
+      "Sebagai pedoman kerja bagi semua pihak dalam penyelenggaraan kegiatan di Desa",
+      "Sebagai wadah untuk menjalankan kepentingan Kepala Desa dan Badan Permusyawaratan Desa",
+      "Sebagai acuan dalam rangka pengendalian dan pengawasan",
+      "Mengurangi kemungkinan terjadinya penyimpangan dan kesalahan",
+      "Semua salah"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Peraturan Desa dibuat untuk kepentingan dan kemaslahatan masyarakat Desa secara umum, bukan hanya sebagai wadah untuk menjalankan kepentingan Kepala Desa dan BPD."
+  },
+  {
+    "id": 36,
+    "question": "Calon kepala BPD (Badan Permusyawaratan Desa) minimal berpendidikan...",
+    "options": [
+      "SMA",
+      "S1",
+      "Diploma",
+      "SMP"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Salah satu syarat untuk menjadi anggota BPD adalah berpendidikan paling rendah tamat sekolah menengah pertama (SMP) atau sederajat (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 37,
+    "question": "Ketentuan tentang tentang Pengangkatan dan Pemberhentian Kepala Desa ……",
+    "options": [
+      "PERMENDAGRI NO.82 TH 2015",
+      "PERMENDAGRI NO.82 TH 2016",
+      "PERMENDAGRI NO.82 TH 2017",
+      "PERMENDAGRI NO.82 TH 2014"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pengangkatan dan Pemberhentian Kepala Desa diatur dalam Permendagri No. 82 Tahun 2015, tentang Pengangkatan dan Pemberhentian Kepala Desa."
+  },
+  {
+    "id": 38,
+    "question": "Peraturan Desa ditetapkan oleh...",
+    "options": [
+      "Kepala Desa dan BPD",
+      "BPD",
+      "Kepala Desa",
+      "Kepala Desa dan Klian Banjar Dinas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Peraturan Desa ditetapkan oleh Kepala Desa bersama Badan Permusyawaratan Desa (BPD) (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 39,
+    "question": "Ketentuan tentang jumlah anggota BPD yang benar yaitu minimal...",
+    "options": [
+      "7 orang dan maksimal 9 orang",
+      "5 orang dan maksimal 9 orang",
+      "4 orang dan maksimal 10 orang",
+      "6 orang dan maksimal 12 orang"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jumlah anggota BPD ditetapkan dengan jumlah ganjil, paling sedikit 5 (lima) orang dan paling banyak 9 (sembilan) orang (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 40,
+    "question": "Seluruh sumber pendapatan dan pengeluaran desa harus di catat di...",
+    "options": [
+      "Anggaran penerimaan dan pengeluaran keuangan desa",
+      "Keuangan desa",
+      "Anggaran desa",
+      "Anggaran pendapatan dan belanja desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pendapatan dan pengeluaran Desa dicatat dalam Anggaran Pendapatan dan Belanja Desa (APB Desa) (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 41,
+    "question": "Pendapatan desa yang berasal dari dana perimbangan pusat dan daerah diberikan kepada desa berupa alokasi dana desa sekurang-kurangnya...",
+    "options": [
+      "10%",
+      "20%",
+      "25%",
+      "15%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Alokasi Dana Desa (ADD) sekurang-kurangnya 10% dari Dana Perimbangan yang diterima kabupaten/kota setelah dikurangi Dana Alokasi Khusus (UU No. 6 Tahun 2014 Pasal 72 ayat 4)."
+  },
+  {
+    "id": 42,
+    "question": "Rencana pembangunan desa untuk jangka waktu 6 tahun dinamakan...",
+    "options": [
+      "RPD",
+      "RPJMD",
+      "RKPD",
+      "RPPD"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rencana Pembangunan Jangka Menengah Desa (RPJM Desa) adalah rencana kegiatan pembangunan Desa untuk jangka waktu 6 (enam) tahun (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 43,
+    "question": "Pendapatan desa yang berasal dari pajak daerah paling sedikit diberikan kepada desa sebesar...",
+    "options": [
+      "10%",
+      "20%",
+      "25%",
+      "15%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pemerintah Daerah Kabupaten/Kota mengalokasikan bagian dari hasil pajak daerah dan retribusi daerah kepada Desa paling sedikit 10% dari dana perimbangan setelah dikurangi Dana Alokasi Khusus (UU No. 6 Tahun 2014 Pasal 72 ayat 1 huruf b)."
+  },
+  {
+    "id": 44,
+    "question": "Untuk bisa mencalonkan diri sebagai kepala desa, pendidikan minimal calon kepala desa adalah...",
+    "options": [
+      "Diploma/Sarjana",
+      "Sekolah Dasar",
+      "SMA",
+      "SMP"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Calon Kepala Desa harus berpendidikan paling rendah tamat sekolah menengah pertama (SMP) atau sederajat (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 45,
+    "question": "BPD menyampaikan calon Kepala Desa terpilih sebagaimana dimaksud dalam Pasal 42 ayat (3) kepada Bupati/Wali kota paling lama...",
+    "options": [
+      "60 hari",
+      "7 hari",
+      "15 hari",
+      "30 hari"
+    ],
+    "correctAnswer": 1,
+    "explanation": "BPD menyampaikan calon Kepala Desa terpilih kepada Bupati/Wali Kota paling lama 7 (tujuh) hari terhitung sejak tanggal penetapan (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 46,
+    "question": "Diantara larangan kepala desa ialah meninggalkan tugas tanpa alasan yang jelas secara berturut-turut selama...",
+    "options": [
+      "30 hari",
+      "60 hari",
+      "25 hari",
+      "90 hari"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kepala Desa dilarang meninggalkan tugas selama 30 (tiga puluh) hari kerja berturut-turut tanpa alasan yang jelas dan tidak dapat dipertanggungjawabkan (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 47,
+    "question": "Dalam UU No. 6 tahun 2014 pasal (26), dijelaskan bahwa kepala desa wajib...",
+    "options": [
+      "Menyampaikan laporan penyelenggaraan pemerintahan desa setiap akhir tahun anggaran kepada Bupati/Walikota",
+      "Melaksanakan prinsip tata Pemerintahan Desa yang akuntabel, transparan, profesional, efektif, efisien, bersih, serta bebas dari KKN",
+      "Mengembangkan potensi sumber daya alam dan melestarikan lingkungan hidup",
+      "Melaksanakan prinsip tata pemerintahan desa yang akuntabel, transparan, profesional, efektif dan efisien, bersih, serta bebas dari KKN"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Salah satu kewajiban Kepala Desa adalah menyampaikan laporan penyelenggaraan Pemerintahan Desa setiap akhir tahun anggaran kepada Bupati/Wali Kota (UU No. 6 Tahun 2014 Pasal 26 ayat 4)."
+  },
+  {
+    "id": 48,
+    "question": "Perangkat desa meliputi...",
+    "options": [
+      "Sekretaris desa, kepala seksi dan BPD",
+      "Sekretaris desa, kepala kewilayahan dan kepala seksi",
+      "Sekretaris desa, kepala seksi, dan RT",
+      "Sekretaris desa, BPD, dan LPM"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Perangkat Desa terdiri atas Sekretariat Desa (Sekretaris Desa dan Kepala Urusan), Pelaksana Teknis (Kepala Seksi), dan Pelaksana Kewilayahan (Kepala Dusun/sebutan lain) (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 49,
+    "question": "Berdasarkan UU Desa No.6 Tahun 2014, Musyawarah desa diselenggarakan minimal setiap...",
+    "options": [
+      "1 bulan sekali",
+      "3 bulan sekali",
+      "6 bulan sekali",
+      "1 tahun sekali"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Musyawarah Desa (Musdes) diselenggarakan oleh BPD paling kurang sekali dalam 1 (satu) tahun (UU No. 6 Tahun 2014 Pasal 55)."
+  },
+  {
+    "id": 50,
+    "question": "Yang bukan merupakan tahapan dalam pemilihan kepala desa adalah...",
+    "options": [
+      "Penetapan",
+      "Pencalonan",
+      "Rapat panitia",
+      "Pemungutan suara"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tahapan utama Pilkades meliputi Perencanaan, Persiapan (Pembentukan Panitia), Pencalonan, Pemungutan Suara, dan Penetapan. 'Rapat panitia' adalah bagian dari proses, bukan tahapan utama yang setara dengan yang lain."
+  },
+  {
+    "id": 51,
+    "question": "Berikut ini bukan alasan Kepala Desa berhenti yaitu...",
+    "options": [
+      "Mencalonkan diri menjadi anggota dewan",
+      "Diberhentikan",
+      "Meninggal dunia",
+      "Mengundurkan diri"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mencalonkan diri menjadi anggota dewan (DPR, DPD, DPRD) adalah salah satu alasan Kepala Desa diberhentikan sementara, yang kemudian menjadi alasan diberhentikan (UU No. 6 Tahun 2014 Pasal 43)."
+  },
+  {
+    "id": 52,
+    "question": "Untuk menjadi Perangkat Desa usia minimal dan maksimal yaitu...",
+    "options": [
+      "20 - 60 tahun",
+      "17 - 42 tahun",
+      "20 - 42 tahun",
+      "20 - 45 tahun"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Syarat usia untuk menjadi Perangkat Desa adalah paling rendah 20 (dua puluh) tahun dan paling tinggi 42 (empat puluh dua) tahun (Permendagri No. 67 Tahun 2017 tentang Perubahan Atas Permendagri No. 83 Tahun 2015)."
+  },
+  {
+    "id": 53,
+    "question": "Salah satu syarat untuk menjadi perangkat desa yaitu berpendidikan minimal...",
+    "options": [
+      "Sarjana",
+      "SMP",
+      "SMA",
+      "SD"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Calon Perangkat Desa harus berpendidikan paling rendah sekolah menengah umum atau yang sederajat (SMA/SMK) (Permendagri No. 83 Tahun 2015)."
+  },
+  {
+    "id": 54,
+    "question": "Menurut UU No. 6 tahun 2014 tentang desa, Desa adalah...",
+    "options": [
+      "Kesatuan masyarakat yang tergabung menjadi satu di sebuah wilayah tanpa membedakan ras, suku, dan agama",
+      "Kesatuan masyarakat hukum yang memiliki batas wilayah yang berwenang untuk mengatur dan mengurus urusan pemerintahan",
+      "Kesatuan masyarakat yang berkumpul satu dan membentuk sebuah desa di suatu wilayah",
+      "Kesatuan masyarakat yang bernaung di bawah kabupaten/kota dan dilindungi oleh hukum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Desa adalah kesatuan masyarakat hukum yang memiliki batas wilayah yang berwenang untuk mengatur dan mengurus urusan pemerintahan, kepentingan masyarakat setempat berdasarkan prakarsa masyarakat, hak asal usul, dan/atau hak tradisional yang diakui dan dihormati dalam sistem pemerintahan Negara Kesatuan Republik Indonesia (UU No. 6 Tahun 2014 Pasal 1)."
+  },
+  {
+    "id": 55,
+    "question": "Keuangan desa adalah...",
+    "options": [
+      "Uang yang bersumber dari dana desa dan alokasi dana desa",
+      "Semua hak dan kewajiban yang dapat dinilai dengan uang serta segala sesuatu berupa uang dan barang yang berhubungan dengan pelaksanaan hak dan kewajiban desa",
+      "Semua hak dan kewajiban desa yang dapat dinilai dengan uang yang bersumber dari pendapatan asli desa",
+      "Semua hak dan kewajiban desa yang dapat dinilai dengan uang yang berasal dari penjualan desa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Keuangan Desa adalah semua hak dan kewajiban Desa yang dapat dinilai dengan uang serta segala sesuatu berupa uang dan barang yang berhubungan dengan pelaksanaan hak dan kewajiban Desa (UU No. 6 Tahun 2014 Pasal 71)."
+  },
+  {
+    "id": 56,
+    "question": "Dalam UU No. 6 tahun 2014 pasal (9) dijelaskan bahwa desa dapat dihapuskan karena alasan...",
+    "options": [
+      "Perintah dari Presiden dan Bupati",
+      "Terjadi kekosongan pemerintah desa",
+      "Konflik antarmasyarakat yang berkepanjangan",
+      "Bencana alam dan/atau kepentingan program nasional yang strategis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Desa dapat dihapus karena bencana alam dan/atau kepentingan program nasional yang strategis (UU No. 6 Tahun 2014 Pasal 9)."
+  },
+  {
+    "id": 57,
+    "question": "Apa yang dimaksud dengan pembangunan desa?",
+    "options": [
+      "Upaya persaingan antardesa dengan desa lain yang dalam hal kemajuan",
+      "Upaya peningkatan pemerintah desa bersama masyarakat desa dalam membangun sarana dan prasarana desa",
+      "Suatu cara yang dilakukan oleh pemerintah desa dalam mengembangkan desanya supaya maju",
+      "Upaya peningkatan kualitas hidup dan kehidupan untuk sebesar-besarnya kesejahteraan masyarakat desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pembangunan Desa adalah upaya peningkatan kualitas hidup dan kehidupan untuk sebesar-besarnya kesejahteraan masyarakat desa (UU No. 6 Tahun 2014 Pasal 78)."
+  },
+  {
+    "id": 58,
+    "question": "Berikut ini adalah pihak yang berhak menyelenggarakan musyawarah desa yaitu...",
+    "options": [
+      "LPM",
+      "Pemerintah desa berserta unsur lainnya",
+      "Masyarakat desa",
+      "BPD"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Musyawarah Desa (Musdes) diselenggarakan oleh Badan Permusyawaratan Desa (BPD) (UU No. 6 Tahun 2014 Pasal 55)."
+  },
+  {
+    "id": 59,
+    "question": "Kepala desa mempunyai hak untuk...",
+    "options": [
+      "Memelihara ketentraman dan ketertiban masyarakat desa",
+      "Melaksanakan prinsip tata pemerintahan yang transparan, profesional, akuntabel, bersih, efektif dan efisien, serta bebas dari KKN",
+      "Meningkatkan kesejahteraan masyarakat desa",
+      "Mengajukan rancangan dan menetapkan Peraturan Desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mengajukan rancangan dan menetapkan Peraturan Desa adalah salah satu hak Kepala Desa (UU No. 6 Tahun 2014 Pasal 27)."
+  },
+  {
+    "id": 60,
+    "question": "Mengangkat dan memberhentikan Perangkat Desa dan menetapkan Peraturan Desa adalah...",
+    "options": [
+      "Kewajiban Kepala Desa",
+      "Hak Kepala Desa",
+      "Tugas Kepala Desa",
+      "Wewenang Kepala Desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mengangkat dan memberhentikan Perangkat Desa dan menetapkan Peraturan Desa adalah Wewenang Kepala Desa (UU No. 6 Tahun 2014 Pasal 26 ayat 2)."
+  },
+  {
+    "id": 61,
+    "question": "Memberikan pengakuan dan penghormatan atas Desa yang sudah ada dengan keberagamannya sebelum dan sesudah terbentuknya NKRI adalah tujuan dari...",
+    "options": [
+      "Masyarakat Desa dan Pemerintah Desa",
+      "Pengaturan Desa",
+      "Peraturan Desa",
+      "Pemerintah Desa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Memberikan pengakuan dan penghormatan atas Desa yang sudah ada dengan keberagamannya sebelum dan sesudah terbentuknya NKRI adalah tujuan dari pengaturan Desa (UU No. 6 Tahun 2014 Pasal 3)."
+  },
+  {
+    "id": 62,
+    "question": "Berikut ini yang bukan termasuk azaz dari penyelenggaraan pemerintah desa adalah..",
+    "options": [
+      "Akuntabilitas",
+      "Proporsionalitas",
+      "Subsidiaritas",
+      "Efektivitas dan efisiensi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Subsidiaritas adalah salah satu asas pengaturan Desa, tetapi bukan asas penyelenggaraan Pemerintahan Desa (UU No. 6 Tahun 2014 Pasal 2)."
+  },
+  {
+    "id": 63,
+    "question": "Pemegang kekuasaan pengelola keuangan desa adalah...",
+    "options": [
+      "Kepala Desa",
+      "Tim Pelaksana Kegiatan (TPK)",
+      "Bendahara Desa",
+      "Kepala Urusan Keuangan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kepala Desa adalah Pemegang Kekuasaan Pengelolaan Keuangan Desa (PPKD) (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 64,
+    "question": "Pelaksanaan teknis yang melaksanakan urusan pelayanan yang meliputi pendataan, pelayanan, penetapan, dan pelaporan adalah tugas dari...",
+    "options": [
+      "Kepala Urusan Tata Usaha dan Umum",
+      "Kepala Urusan Keuangan",
+      "Kepala Seksi Pelayanan",
+      "Kepala Seksi Kesejahteraan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tugas tersebut adalah tugas Kepala Seksi Pelayanan (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 65,
+    "question": "Anggota Badan Permusyawaratan Desa (BPD) wajib menyampaikan Laporan Keterangan Penyelenggaraan Pemerintahan Desa (LKPPD) kepada Bupati/Walikota setiap akhir tahun anggaran. Pernyataan tersebut adalah...",
+    "options": [
+      "Benar",
+      "Salah, LKPPD disampaikan kepada BPD",
+      "Salah, LKPPD disampaikan kepada masyarakat",
+      "Salah, yang menyampaikan LKPPD adalah Kepala Desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pernyataan tersebut salah. Yang menyampaikan Laporan Penyelenggaraan Pemerintahan Desa (LPPDes) atau Laporan Keterangan Penyelenggaraan Pemerintahan Desa (LKPPD) kepada Bupati/Walikota adalah Kepala Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 66,
+    "question": "Badan Permusyawaratan Desa (BPD) berfungsi sebagai...",
+    "options": [
+      "Pelaksana teknis pembangunan desa",
+      "Unsur penyelenggara Pemerintahan Desa",
+      "Unsur pelaksana Pembangunan Desa",
+      "Unsur pemerintahan yang melaksanakan fungsi pengawasan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "BPD adalah lembaga yang melaksanakan fungsi pemerintahan yang anggotanya merupakan wakil dari penduduk desa berdasarkan keterwakilan wilayah dan ditetapkan secara demokratis (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 67,
+    "question": "Rancangan Peraturan Desa tentang Anggaran Pendapatan dan Belanja Desa (APB Desa), Perubahan APB Desa, dan Pertanggungjawaban pelaksanaan APB Desa wajib dievaluasi oleh...",
+    "options": [
+      "BPD",
+      "Camat",
+      "Inspektorat Kabupaten/Kota",
+      "Bupati/Wali Kota"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rancangan Peraturan Desa tentang APB Desa dan perubahannya dievaluasi oleh Bupati/Wali Kota melalui Camat (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 68,
+    "question": "Kepala Desa dapat diberhentikan berdasarkan Keputusan Bupati/Walikota. Hal ini diatur dalam...",
+    "options": [
+      "Peraturan Pemerintah Nomor 43 Tahun 2014",
+      "Undang-Undang Nomor 6 Tahun 2014",
+      "Peraturan Menteri Dalam Negeri Nomor 110 Tahun 2016",
+      "Peraturan Menteri Dalam Negeri Nomor 82 Tahun 2015"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pemberhentian Kepala Desa diatur dalam Permendagri No. 82 Tahun 2015 tentang Pengangkatan dan Pemberhentian Kepala Desa."
+  },
+  {
+    "id": 69,
+    "question": "Yang termasuk kekayaan asli desa adalah, kecuali...",
+    "options": [
+      "Tanah Kas Desa",
+      "Pasar Desa",
+      "Pejabat Fungsional di Desa",
+      "Bangunan Desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pejabat Fungsional di Desa adalah bagian dari sumber daya manusia, bukan kekayaan atau aset Desa. Kekayaan asli Desa meliputi tanah kas desa, pasar desa, bangunan desa, dan aset desa lainnya."
+  },
+  {
+    "id": 70,
+    "question": "Permendagri yang mengatur tentang Pedoman Pengelolaan Keuangan Desa adalah...",
+    "options": [
+      "Permendagri No. 113 Tahun 2014",
+      "Permendagri No. 20 Tahun 2018",
+      "Permendagri No. 20 Tahun 2017",
+      "Permendagri No. 1 Tahun 2016"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Permendagri No. 20 Tahun 2018 mengatur tentang Pedoman Pengelolaan Keuangan Desa, menggantikan Permendagri No. 113 Tahun 2014."
+  },
+  {
+    "id": 71,
+    "question": "Yang tidak termasuk tahapan siklus pengelolaan keuangan desa menurut Permendagri No. 20 Tahun 2018 adalah...",
+    "options": [
+      "Perencanaan",
+      "Penatausahaan",
+      "Pengawasan",
+      "Pelaporan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tahapan siklus pengelolaan keuangan Desa meliputi Perencanaan, Pelaksanaan, Penatausahaan, Pelaporan, dan Pertanggungjawaban. Pengawasan adalah fungsi yang melekat pada seluruh tahapan, tetapi bukan tahapan tersendiri."
+  },
+  {
+    "id": 72,
+    "question": "Lembaga yang wajib menyelenggarakan Musyawarah Desa (Musdes) adalah...",
+    "options": [
+      "Kepala Desa",
+      "Camat",
+      "BPD",
+      "Lembaga Adat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Musyawarah Desa (Musdes) diselenggarakan oleh Badan Permusyawaratan Desa (BPD) (UU No. 6 Tahun 2014 Pasal 55)."
+  },
+  {
+    "id": 73,
+    "question": "Kepala Desa memegang jabatan selama...",
+    "options": [
+      "5 tahun",
+      "6 tahun",
+      "4 tahun",
+      "8 tahun"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kepala Desa memegang jabatan selama 6 (enam) tahun terhitung sejak tanggal pelantikan dan dapat menjabat paling banyak 3 (tiga) kali masa jabatan secara berturut-turut atau tidak secara berturut-turut (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 74,
+    "question": "Badan Permusyawaratan Desa (BPD) melaksanakan fungsi...",
+    "options": [
+      "Menetapkan Peraturan Desa bersama Kepala Desa",
+      "Mengangkat dan memberhentikan Perangkat Desa",
+      "Menyusun perencanaan pembangunan desa",
+      "Melaksanakan pembangunan desa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Salah satu fungsi BPD adalah membahas dan menyepakati Rancangan Peraturan Desa bersama Kepala Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 75,
+    "question": "Jangka waktu penyusunan Rencana Kerja Pemerintah Desa (RKP Desa) adalah...",
+    "options": [
+      "1 tahun",
+      "3 tahun",
+      "6 tahun",
+      "5 tahun"
+    ],
+    "correctAnswer": 0,
+    "explanation": "RKP Desa adalah penjabaran dari RPJM Desa untuk jangka waktu 1 (satu) tahun (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 76,
+    "question": "Yang bertugas melakukan pembinaan kemasyarakatan, antara lain pembinaan kerukunan, ketentraman dan ketertiban adalah Kepala Seksi...",
+    "options": [
+      "Pemerintahan",
+      "Kesejahteraan",
+      "Pelayanan",
+      "Tata Usaha"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pembinaan ketentraman dan ketertiban, serta pembinaan masalah pertanahan, adalah tugas Kepala Seksi Pemerintahan (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 77,
+    "question": "Masa jabatan anggota BPD adalah...",
+    "options": [
+      "4 tahun",
+      "5 tahun",
+      "6 tahun",
+      "7 tahun"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Masa jabatan anggota BPD adalah 6 (enam) tahun dan dapat dipilih kembali hanya untuk 2 (dua) kali masa jabatan berikutnya (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 78,
+    "question": "Kepala Desa dapat diberhentikan sementara oleh Bupati/Wali Kota apabila...",
+    "options": [
+      "Tidak melaksanakan tugas selama 30 hari berturut-turut",
+      "Dinyatakan sebagai terpidana berdasarkan putusan pengadilan yang telah berkekuatan hukum tetap karena tindak pidana yang diancam dengan pidana penjara paling singkat 5 tahun",
+      "Mencalonkan diri sebagai anggota DPR, DPD, DPRD",
+      "Jawaban (a) dan (c) benar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kepala Desa diberhentikan sementara karena (a) meninggalkan tugas 30 hari berturut-turut dan (c) mencalonkan diri sebagai anggota DPR/DPD/DPRD. Jawaban (b) adalah alasan pemberhentian, bukan pemberhentian sementara (UU No. 6 Tahun 2014 Pasal 42 dan 43)."
+  },
+  {
+    "id": 79,
+    "question": "Pendapatan Asli Desa (PADes) terdiri atas...",
+    "options": [
+      "Hasil usaha, hasil aset, swadaya dan partisipasi, lain-lain PADes yang sah",
+      "Dana Desa, Alokasi Dana Desa, Bagi Hasil Pajak",
+      "Bantuan Keuangan Provinsi dan Kabupaten",
+      "Hibah dan sumbangan dari pihak ketiga yang tidak mengikat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pendapatan Asli Desa terdiri atas Hasil usaha, Hasil aset, Hasil Swadaya dan Partisipasi, Hasil Gotong Royong, dan Lain-lain Pendapatan Asli Desa yang sah (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 80,
+    "question": "Pengadaan barang/jasa di Desa berpedoman pada...",
+    "options": [
+      "Peraturan Presiden tentang Pengadaan Barang/Jasa Pemerintah",
+      "Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP)",
+      "Peraturan Bupati/Wali Kota",
+      "Peraturan Desa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pengadaan barang/jasa di Desa berpedoman pada Peraturan LKPP, saat ini Peraturan LKPP Nomor 12 Tahun 2021 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah di Desa."
+  },
+  {
+    "id": 81,
+    "question": "Membentuk Panitia Pemilihan Kepala Desa (Pilkades) merupakan tugas dan wewenang dari...",
+    "options": [
+      "Pemerintah Desa",
+      "Kepala Desa",
+      "Badan Permusyawaratan Desa (BPD)",
+      "Masyarakat Desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "BPD membentuk Panitia Pemilihan Kepala Desa (Pilkades) (Permendagri No. 112 Tahun 2014)."
+  },
+  {
+    "id": 82,
+    "question": "Dana yang dialokasikan dalam APBN kepada Desa untuk mendanai penyelenggaraan pemerintahan, pelaksanaan pembangunan, pembinaan kemasyarakatan, dan pemberdayaan masyarakat disebut...",
+    "options": [
+      "Alokasi Dana Desa (ADD)",
+      "Bagi Hasil Pajak Daerah",
+      "Dana Desa",
+      "Bantuan Keuangan Kabupaten"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Dana Desa adalah dana yang bersumber dari APBN yang diperuntukkan bagi Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 83,
+    "question": "Proses penetapan Peraturan Desa di Desa Adat dilakukan melalui...",
+    "options": [
+      "Musyawarah Adat",
+      "Musyawarah Desa Adat",
+      "Rembug Desa",
+      "Musyawarah BPD dan Kepala Desa Adat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Penetapan Peraturan Desa di Desa Adat dilakukan melalui Musyawarah Desa Adat atau nama lain (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 84,
+    "question": "Kepala Desa dapat mendelegasikan kekuasaan pengelolaan keuangan desa kepada...",
+    "options": [
+      "Bendahara Desa",
+      "Kepala Urusan Keuangan",
+      "Sekretaris Desa",
+      "Semua Perangkat Desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Desa mendelegasikan sebagian kekuasaan pengelolaan keuangan desa kepada Sekretaris Desa sebagai Koordinator Pelaksana Teknis Pengelolaan Keuangan Desa (PTPKD) (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 85,
+    "question": "Pencairan Dana Desa dari Rekening Kas Umum Negara (RKUN) ke Rekening Kas Umum Daerah (RKUD) dilakukan secara...",
+    "options": [
+      "Bertahap",
+      "Sekaligus",
+      "Sesuai kebutuhan",
+      "Sistem reimburse"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pencairan Dana Desa dari RKUN ke RKUD dilakukan secara bertahap sesuai peraturan perundang-undangan (PP No. 60 Tahun 2014)."
+  },
+  {
+    "id": 86,
+    "question": "Peraturan Desa yang dibuat bersama Kepala Desa dan BPD, setelah diundangkan, wajib ditempatkan dalam...",
+    "options": [
+      "Lembaran Negara",
+      "Berita Negara",
+      "Lembaran Desa",
+      "Berita Desa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Peraturan Desa diundangkan dalam Berita Desa (UU No. 6 Tahun 2014 Pasal 70)."
+  },
+  {
+    "id": 87,
+    "question": "Penetapan Peraturan Desa tentang APB Desa harus dilaksanakan paling lambat...",
+    "options": [
+      "31 Desember tahun berjalan",
+      "30 November tahun berjalan",
+      "Akhir bulan Januari tahun anggaran berikutnya",
+      "Akhir bulan Maret tahun anggaran berikutnya"
+    ],
+    "correctAnswer": 0,
+    "explanation": "APB Desa harus ditetapkan dengan Peraturan Desa paling lambat tanggal 31 Desember tahun anggaran sebelumnya (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 88,
+    "question": "Laporan Pertanggungjawaban Realisasi Pelaksanaan APB Desa wajib disampaikan kepada Bupati/Wali Kota paling lambat...",
+    "options": [
+      "3 bulan setelah akhir tahun anggaran",
+      "1 bulan setelah akhir tahun anggaran",
+      "6 bulan setelah akhir tahun anggaran",
+      "31 Maret tahun anggaran berikutnya"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Laporan Pertanggungjawaban Realisasi Pelaksanaan APB Desa disampaikan kepada Bupati/Wali Kota paling lambat 3 (tiga) bulan setelah berakhirnya tahun anggaran (Permendagri No. 20 Tahun 2018)."
+  },
+  {
+    "id": 89,
+    "question": "Perangkat Desa yang berkedudukan sebagai unsur staf Sekretariat Desa yang bertugas di bidang pelayanan teknis dan dukungan administrasi kepada Kepala Desa adalah...",
+    "options": [
+      "Kepala Seksi",
+      "Kepala Urusan",
+      "Kepala Kewilayahan",
+      "Kepala Dusun"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kepala Urusan (Kaur) adalah unsur staf Sekretariat Desa yang bertugas di bidang pelayanan teknis dan administrasi (Permendagri No. 84 Tahun 2015)."
+  },
+  {
+    "id": 90,
+    "question": "Kewenangan lokal berskala Desa adalah kewenangan untuk mengatur dan mengurus kepentingan masyarakat Desa yang telah diatur dan dijalankan oleh Desa atau mampu dan patut dijalankan oleh Desa untuk meningkatkan kesejahteraan masyarakat Desa. Pernyataan tersebut adalah...",
+    "options": [
+      "Benar",
+      "Salah, karena kewenangan lokal berskala Desa diatur oleh Pemerintah Kabupaten/Kota",
+      "Salah, karena ini adalah definisi dari hak asal usul",
+      "Salah, karena kewenangan Desa hanya diatur dalam UU Desa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pernyataan tersebut benar dan merupakan definisi resmi dari kewenangan lokal berskala Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 91,
+    "question": "Pengelolaan aset Desa yang berasal dari perolehan lainnya yang sah diatur dalam Peraturan Menteri Dalam Negeri (Permendagri) Nomor...",
+    "options": [
+      "1 Tahun 2016",
+      "113 Tahun 2014",
+      "20 Tahun 2018",
+      "84 Tahun 2015"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Permendagri No. 1 Tahun 2016 mengatur tentang Pengelolaan Aset Desa."
+  },
+  {
+    "id": 92,
+    "question": "Perangkat Desa dilarang menjadi pengurus partai politik. Jika melanggar, sanksi yang dikenakan adalah...",
+    "options": [
+      "Teguran lisan",
+      "Pemberhentian sementara",
+      "Pemberhentian",
+      "Penundaan gaji"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Perangkat Desa yang menjadi pengurus partai politik wajib diberhentikan (UU No. 6 Tahun 2014 Pasal 51 dan Permendagri No. 83 Tahun 2015)."
+  },
+  {
+    "id": 93,
+    "question": "Badan Permusyawaratan Desa (BPD) wajib menyerap aspirasi masyarakat secara rutin, minimal...",
+    "options": [
+      "1 bulan sekali",
+      "2 bulan sekali",
+      "3 bulan sekali",
+      "6 bulan sekali"
+    ],
+    "correctAnswer": 2,
+    "explanation": "BPD wajib menyelenggarakan dan melaksanakan Musyawarah Desa serta menyerap aspirasi masyarakat secara rutin paling sedikit 3 (tiga) bulan sekali (Permendagri No. 110 Tahun 2016 tentang BPD)."
+  },
+  {
+    "id": 94,
+    "question": "Kepala Desa dilarang merangkap jabatan sebagai:",
+    "options": [
+      "Anggota BPD",
+      "Anggota Dewan Perwakilan Rakyat Daerah",
+      "Pengurus Lembaga Kemasyarakatan Desa",
+      "Semua jawaban benar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kepala Desa dilarang merangkap jabatan sebagai pimpinan dan/atau anggota BPD, Anggota DPR/DPD/DPRD, dan jabatan lain yang diatur dalam peraturan perundang-undangan (UU No. 6 Tahun 2014 Pasal 29)."
+  },
+  {
+    "id": 95,
+    "question": "Lembaga yang bertugas sebagai mitra Pemerintah Desa dalam proses perencanaan pembangunan Desa adalah...",
+    "options": [
+      "Badan Permusyawaratan Desa (BPD)",
+      "Lembaga Pemberdayaan Masyarakat (LPM)",
+      "Rukun Tetangga (RT)",
+      "Tim Penggerak PKK"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lembaga Pemberdayaan Masyarakat (LPM) atau sebutan lain bertugas membantu Kepala Desa dalam penyusunan rencana pembangunan Desa (Permendagri No. 18 Tahun 2018 tentang Lembaga Kemasyarakatan Desa)."
+  },
+  {
+    "id": 96,
+    "question": "Sistem informasi Desa adalah upaya yang dilakukan oleh Pemerintah Desa untuk...",
+    "options": [
+      "Membangun infrastruktur jaringan internet",
+      "Menciptakan aplikasi berbasis digital",
+      "Menyediakan informasi mengenai Desa yang transparan",
+      "Semua jawaban salah"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sistem Informasi Desa digunakan untuk menyediakan informasi bagi Pemerintah Daerah Kabupaten/Kota, Pemerintah Provinsi, dan Pemerintah, serta masyarakat Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 97,
+    "question": "Yang tidak termasuk dalam lingkup pemberdayaan masyarakat Desa adalah...",
+    "options": [
+      "Peningkatan kualitas sumber daya manusia",
+      "Peningkatan sarana dan prasarana desa",
+      "Penyediaan dan peningkatan akses terhadap pelayanan dasar",
+      "Peningkatan pendapatan masyarakat Desa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Peningkatan sarana dan prasarana desa termasuk dalam **Pembangunan Desa**, bukan Pemberdayaan Masyarakat Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 98,
+    "question": "Yang melakukan pembinaan dan pengawasan terhadap penyelenggaraan Pemerintahan Desa adalah...",
+    "options": [
+      "Camat",
+      "Bupati/Wali Kota",
+      "Gubernur",
+      "Menteri Dalam Negeri"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bupati/Wali Kota melakukan pembinaan dan pengawasan terhadap penyelenggaraan Pemerintahan Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 99,
+    "question": "Peraturan Desa berlaku setelah...",
+    "options": [
+      "Ditetapkan oleh Kepala Desa",
+      "Disepakati oleh BPD dan Kepala Desa",
+      "Diundangkan dalam Berita Desa",
+      "Dievaluasi oleh Camat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Peraturan Desa mulai berlaku sejak diundangkan dalam Lembaran Desa atau Berita Desa (UU No. 6 Tahun 2014)."
+  },
+  {
+    "id": 100,
+    "question": "Perangkat Desa yang bertugas sebagai unsur pembantu Kepala Desa dalam pelaksanaan tugas kewilayahan adalah...",
+    "options": [
+      "Kepala Urusan",
+      "Kepala Seksi",
+      "Kepala Dusun",
+      "Sekretaris Desa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kepala Dusun (sebutan lain Kepala Kewilayahan) adalah unsur Pelaksana Kewilayahan yang bertugas membantu Kepala Desa dalam pelaksanaan tugas kewilayahan (Permendagri No. 84 Tahun 2015)."
+  }
+]
